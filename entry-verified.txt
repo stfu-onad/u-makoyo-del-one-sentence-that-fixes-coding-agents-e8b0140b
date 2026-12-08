@@ -1,0 +1,7 @@
+Entry text:
+Never call a task done until you run the project's tests and quote the exact output; list anything untested as untested, never as working.
+
+Character length: 138
+MD5 of entry.txt: 64a198f4d686df541db35351a04a9602
+Checks: UTF-8, single line (no newline), 1-200 characters, not whitespace-only — PASS
+Local run: OUTPUT_DIR=/tmp/u-makoyo-out python3 main.py — OK
